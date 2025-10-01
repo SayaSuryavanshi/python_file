@@ -1,0 +1,2609 @@
+{
+  "table_0": [
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "0-50K",
+      "Comp- Green": "10%",
+      "": null,
+      "SATP - Green": "10%",
+      "SATP Red": "0%"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "50-1 Lakhs",
+      "Comp- Green": "15%",
+      "": null,
+      "SATP - Green": "15%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "1-3 Lakhs",
+      "Comp- Green": "17.5%",
+      "": null,
+      "SATP - Green": "17.5%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "3-5 Lakhs",
+      "Comp- Green": "20%",
+      "": null,
+      "SATP - Green": "20%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "5 Lakhs & above",
+      "Comp- Green": "22.50%",
+      "": null,
+      "SATP - Green": "22.50%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "•\nAgents with EILR  <90% would be eligible for 10% commission on Blue Segments.\n•\nAgents with EILR  >90% would be eligible for 0% commission on Blue Segments.\n•\nRoute buses will be restricted to maximum 17.5% excluding Bihar State. Travelers & School Buses will be excluded from route \nbuses (to be mentioned in policy issued)\n•\nHarvester in Punjab will be consider as a Green segment.",
+      "Comp- Green": null,
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": "PCP\n(Comprehensiv\ne & OD Only)",
+      "Slab": "Slab",
+      "Comp- Green": "Comp - OD",
+      "": "SATP Red",
+      "SATP - Green": "SATP Green",
+      "SATP Red": "OD Only"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "0-20 K",
+      "Comp- Green": "20%",
+      "": "0%",
+      "SATP - Green": "2.50%",
+      "SATP Red": "15%"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "20K & above",
+      "Comp- Green": "25%",
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": null,
+      "Comp- Green": null,
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": "Two Wheeler\n(No Slab)",
+      "Slab": null,
+      "Comp- Green": "Comp - OD",
+      "": "SATP Red",
+      "SATP - Green": "SATP Green",
+      "SATP Red": "OD Only"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": null,
+      "Comp- Green": "15%",
+      "": "0%",
+      "SATP - Green": "2.5%",
+      "SATP Red": "15%"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": "Terms & Conditions for Motor ( CVE,PCP,TWP): \n* Campaign is applicable for Individual Agents of Agency/Banca Channel only)\n* Code change cases would not be eligible for any commission.\n•\nAll payout in Motor SATP (CVE,PCP,TWP) will be as per heat map enclosed.\n•\nComprehensive commercial vehicle will be as per CVE comprehensive heat map.",
+      "Slab": null,
+      "Comp- Green": null,
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    }
+  ],
+  "table_1": [
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "0-50K",
+      "Comp- Green": "10%",
+      "": null,
+      "SATP - Green": "10%",
+      "SATP Red": "0%"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "50-1 Lakhs",
+      "Comp- Green": "15%",
+      "": null,
+      "SATP - Green": "15%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "1-3 Lakhs",
+      "Comp- Green": "17.5%",
+      "": null,
+      "SATP - Green": "17.5%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "3-5 Lakhs",
+      "Comp- Green": "20%",
+      "": null,
+      "SATP - Green": "20%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "5 Lakhs & above",
+      "Comp- Green": "22.50%",
+      "": null,
+      "SATP - Green": "22.50%",
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "•\nAgents with EILR  <90% would be eligible for 10% commission on Blue Segments.\n•\nAgents with EILR  >90% would be eligible for base commission on Blue Segments.\n•\nRoute buses will be restricted to maximum 17.5% excluding Bihar State. Travelers & School Buses will be excluded from route \nbuses (to be mentioned in policy issued)\n•\nHarvester in Punjab will be consider as a Green segment.",
+      "Comp- Green": null,
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": "PCP\n(Comprehensiv\ne & OD Only)",
+      "Slab": "Slab",
+      "Comp- Green": "Comp - OD",
+      "": "SATP Red",
+      "SATP - Green": "SATP Green",
+      "SATP Red": "OD Only"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "0-20 K",
+      "Comp- Green": "20%",
+      "": "0%",
+      "SATP - Green": "2.50%",
+      "SATP Red": "15%"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": "20K & above",
+      "Comp- Green": "25%",
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": null,
+      "Comp- Green": null,
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": "Two Wheeler\n(No Slab)",
+      "Slab": null,
+      "Comp- Green": "Comp - OD",
+      "": "SATP Red",
+      "SATP - Green": "SATP Green",
+      "SATP Red": "OD Only"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": null,
+      "Slab": null,
+      "Comp- Green": "15%",
+      "": "0%",
+      "SATP - Green": "2.5%",
+      "SATP Red": "15%"
+    },
+    {
+      "CVE \n(Comprehensiv\ne & SATP)": "Terms & Conditions for Motor ( CVE,PCP,TWP): \n* Campaign is applicable for Individual Agents of Agency/Banca Channel only)\n* Code change cases would not be eligible for any commission.\n•\nAll payout in Motor SATP (CVE,PCP,TWP) will be as per heat map enclosed.\n•\nComprehensive commercial vehicle will be as per CVE comprehensive heat map.",
+      "Slab": null,
+      "Comp- Green": null,
+      "": null,
+      "SATP - Green": null,
+      "SATP Red": null
+    }
+  ],
+  "table_2": [
+    {
+      "Non Motor": null,
+      "Slab": "0-25K",
+      "Non Motor other \nthen KSN": "15%",
+      "": null,
+      "KSN": "14%",
+      "GPA/GMC": "Base only",
+      "Red": "11.5%",
+      "Red Declined": "5%"
+    },
+    {
+      "Non Motor": null,
+      "Slab": "25- 1 Lakhs",
+      "Non Motor other \nthen KSN": "20%",
+      "": null,
+      "KSN": "20%",
+      "GPA/GMC": null,
+      "Red": null,
+      "Red Declined": null
+    },
+    {
+      "Non Motor": null,
+      "Slab": "1-3 Lakhs",
+      "Non Motor other \nthen KSN": "22.5%",
+      "": null,
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": null,
+      "Red Declined": null
+    },
+    {
+      "Non Motor": null,
+      "Slab": "3 & above",
+      "Non Motor other \nthen KSN": "25%",
+      "": null,
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": null,
+      "Red Declined": null
+    },
+    {
+      "Non Motor": null,
+      "Slab": "•\nNon Preferred segment will be eligible only for Base payout only in Fire Segment. \n* Non preferred segment will be considered for GWP Slab purpose .\n* KSN, GMC and GPA will not form part of Non Motor GWP slab. Only base commission on GMC & GPA\n* All extensions and endorsements will be eligible for previous year payout (Tran-1).\n•\nBattery operated bikes will be a part of Non Motor volume scheme",
+      "Non Motor other \nthen KSN": null,
+      "": null,
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": null,
+      "Red Declined": null
+    },
+    {
+      "Non Motor": null,
+      "Slab": null,
+      "Non Motor other \nthen KSN": null,
+      "": null,
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": null,
+      "Red Declined": null
+    },
+    {
+      "Non Motor": "KSN (RTO Wise)",
+      "Slab": "Slab (KSN)",
+      "Non Motor other \nthen KSN": "Punjab, HR & UP",
+      "": null,
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": "Rest of India",
+      "Red Declined": null
+    },
+    {
+      "Non Motor": null,
+      "Slab": null,
+      "Non Motor other \nthen KSN": "Old",
+      "": "New",
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": "Old",
+      "Red Declined": null
+    },
+    {
+      "Non Motor": null,
+      "Slab": "0 to 50 K",
+      "Non Motor other \nthen KSN": "14%",
+      "": "IRDA",
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": "IRDA",
+      "Red Declined": null
+    },
+    {
+      "Non Motor": null,
+      "Slab": ">50 K",
+      "Non Motor other \nthen KSN": "20%",
+      "": "IRDA",
+      "KSN": null,
+      "GPA/GMC": null,
+      "Red": "IRDA",
+      "Red Declined": null
+    }
+  ],
+  "table_3": [
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    },
+    {
+      "": null
+    }
+  ],
+  "table_4": [
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "Slab",
+      "": "Fresh"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "Less then 3 Lakhs",
+      "": "Base"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "3 Lakhs to 5 Lakhs",
+      "": "30%"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "5 Lakhs to 10 Lakhs",
+      "": "40%"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "10 Lakhs to 15 Lakhs",
+      "": "42%"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "15 Lakhs to 20 Lakhs",
+      "": "45%"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "20 Lakhs & above",
+      "": "50%"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": null,
+      "": null
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "Own Renewal Health Policy Payout",
+      "": null
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "Each Policy",
+      "": "15%"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "•\nAdditional payout on Sum Insured Increment. ( Increased Sum insured in the policy  should be \nminimum 5 Lacs and above to avail this extra commission). For example ( Existing policy with SI 1 \nLac will be eligible for 10% extra only when the new Sun Insured reaches 5 Lacs and above).\n•\nPolicies with Only 50K Sum Insured increment will not be considered for additional payout, for \nincrement of Sum insured minimum 1 Lakh SI additional would be required to be considered for \nadditional payout.",
+      "": "10% (Total 25%)"
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": null,
+      "": null
+    },
+    {
+      "Fresh Health Policy Payout on Sum Insured Basis (from 1st Policy Onwards)": "Terms & Conditions:\n•\nPolicies under debtors are not eligible for scheme\n•\nCritical Ill (CIB) will be restricted to IRDA payout only.",
+      "": null
+    }
+  ],
+  "table_5": [
+    {
+      "Make": "A.1 GVW upto 7500 kg",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Blue",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "A.1 GVW 7500-12000 kg",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Blue",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "A.1 GVW 12000-20000 kg",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Blue",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "A.1 GVW 20000-40000 kg",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "A.1 GVW GT 40000 kg",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Blue",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Blue",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "A2-GOODS CARRYING (PRIVATE)",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Blue",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Blue",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "A3-THREE WHEELER (PUBLIC)",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Blue",
+      "J&k": "Green",
+      "PB": "Blue",
+      "RJ": "Blue",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Blue",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Blue",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "A4-THREE WHEELER (PRIVATE)",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Blue",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "B1",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Blue",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Blue",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "C1A-TAXI",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "C1B- SEATING CAPACITY 02-06",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "C2- SEATING CAPACITY 06-10",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "C2- SEATING CAPACITY 11-18",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "C2- SEATING CAPACITY 19-36",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Blue",
+      "MP": "Blue",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Green",
+      "RJ": "Blue",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Blue",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Blue",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "C2- SEATING CAPACITY 37-60",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Blue",
+      "MP": "Blue",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Green",
+      "RJ": "Blue",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Blue",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Blue",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Blue",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "C2- SEATING CAPACITY GREATER THAN 60",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Blue",
+      "MP": "Blue",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Blue",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "C3-THREE WHEELERS",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Blue",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "C4-TWO WHEELERS",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Blue",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "CLASS E",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Blue",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "CLASS F",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "CLASS G",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Green",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "D-AMBULANCE",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Blue",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Blue",
+      "RJ": "Blue",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "D-EXCAVATORS",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "D-MOBILE CRANES",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "D-OTHERS",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    },
+    {
+      "Make": "D-PUBLICITY VANS",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "D-TRACTOR",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Blue",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Blue",
+      "PB": "Blue",
+      "RJ": "Blue",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Blue",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "D-TRANSIT MIXTURES",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Green",
+      "UTTRAKH\nAND": "Blue",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Blue",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Blue",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Green",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Green",
+      "MUMBAI": "Green",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Blue"
+    },
+    {
+      "Make": "E- RICKSHAW",
+      "ASSAM \n& NE": "Green",
+      "DELHI": "Blue",
+      "UTTRAKH\nAND": "Green",
+      "CHHATTI\nSGARH": "Green",
+      "MP": "Green",
+      "HR": "Blue",
+      "HP": "Green",
+      "J&k": "Green",
+      "PB": "Green",
+      "RJ": "Green",
+      "BIHAR": "Green",
+      "UP": "Green",
+      "JHARKHA\nND": "Green",
+      "ORISSA": "Blue",
+      "WEST \nBENGAL": "Green",
+      "AP": "Green",
+      "TELANGA\nNA": "Green",
+      "GUJARAT": "Green",
+      "KARNATA\nKA": "Blue",
+      "MUMBAI": "Blue",
+      "GOA": "Green",
+      "MH": "Green",
+      "KERALA": "Green",
+      "TAMIL \nNADU": "Green"
+    }
+  ],
+  "table_6": [
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    },
+    {
+      "Commercial Vehicle Segment Grid for Comprehensive Vehicles": null,
+      "": null
+    }
+  ],
+  "table_7": [
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": null
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Others"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Red"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Red"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Red"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Red"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Red"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Red"
+    },
+    {
+      "SATP (CVE,PCP,TWP) Vehicle Heat Map": null,
+      "": "Green"
+    }
+  ],
+  "table_8": [
+    {
+      "S No": null,
+      "Occupanc\ny Code": null,
+      "P400 \nOccupancy \nCode": null,
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 31,
+      "Occupanc\ny Code": 2054,
+      "P400 \nOccupancy \nCode": "054X",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Coal/Coke/Charcoal ball and briquettes Manufacturing",
+      "": null
+    },
+    {
+      "S No": 32,
+      "Occupanc\ny Code": 2057,
+      "P400 \nOccupancy \nCode": "057Y",
+      "Occupancy Description": "Coir Factories",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 33,
+      "Occupanc\ny Code": 2058,
+      "P400 \nOccupancy \nCode": "058Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Collieries - underground Machinery and pit head gear and Dragline Machine used in Collieries",
+      "": null
+    },
+    {
+      "S No": 34,
+      "Occupanc\ny Code": 2063,
+      "P400 \nOccupancy \nCode": "063Y",
+      "Occupancy Description": "Cotton Gin and Press Houses",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 35,
+      "Occupanc\ny Code": 2064,
+      "P400 \nOccupancy \nCode": "064Y",
+      "Occupancy Description": "Cotton Seed cleaning / Delinting FactoryNon Preferred",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 36,
+      "Occupanc\ny Code": 2231,
+      "P400 \nOccupancy \nCode": "231C",
+      "Occupancy Description": "Disposable Diaper Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 37,
+      "Occupanc\ny Code": 2068,
+      "P400 \nOccupancy \nCode": "068Y",
+      "Occupancy Description": "Distilleries",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 38,
+      "Occupanc\ny Code": 2069,
+      "P400 \nOccupancy \nCode": "069Y",
+      "Occupancy Description": "Duplicating/stencil paper ManufacturingNon Preferred",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 39,
+      "Occupanc\ny Code": 2070,
+      "P400 \nOccupancy \nCode": "309X",
+      "Occupancy Description": "Electric Generation Stations - Hydro Power stations",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 40,
+      "Occupanc\ny Code": 2220,
+      "P400 \nOccupancy \nCode": "220C",
+      "Occupancy Description": "Electric Generation Stations - Nuclear Power Plant",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 41,
+      "Occupanc\ny Code": 22102.0,
+      "P400 \nOccupancy \nCode": "308Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Electric Generation Stations - Gas Based / Combined Cycle Power Plant",
+      "": null
+    },
+    {
+      "S No": 42,
+      "Occupanc\ny Code": 2217,
+      "P400 \nOccupancy \nCode": "307Y",
+      "Occupancy Description": "Electric Generation Stations - Thermal Power stations",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 43,
+      "Occupanc\ny Code": 3006,
+      "P400 \nOccupancy \nCode": "U10Y",
+      "Occupancy Description": "Electric Transmission / Distribution LinesNon Preferred",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 44,
+      "Occupanc\ny Code": 2072,
+      "P400 \nOccupancy \nCode": "072X",
+      "Occupancy Description": "Electronic Goods Manufacturing /Assembly",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 45,
+      "Occupanc\ny Code": 2074,
+      "P400 \nOccupancy \nCode": "074E",
+      "Occupancy Description": "Enamel-ware factories",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 46,
+      "Occupanc\ny Code": 2222,
+      "P400 \nOccupancy \nCode": "315E",
+      "Occupancy Description": "Engineering Workshop - Steel Plants",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 47,
+      "Occupanc\ny Code": 2077,
+      "P400 \nOccupancy \nCode": "077X",
+      "Occupancy Description": "Exhibitions, Fetes, Mandaps.",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 48,
+      "Occupanc\ny Code": 2078,
+      "P400 \nOccupancy \nCode": "078Y",
+      "Occupancy Description": "Explosives / Blasting Factories",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 49,
+      "Occupanc\ny Code": 2079,
+      "P400 \nOccupancy \nCode": "079Y",
+      "Occupancy Description": "Fertiliser Manufacturing (others like Phosphatic)",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 50,
+      "Occupanc\ny Code": 2079,
+      "P400 \nOccupancy \nCode": "079Y",
+      "Occupancy Description": "Fertiliser Manufacturing (Petrochemical)Non Preferred",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 51,
+      "Occupanc\ny Code": 2080,
+      "P400 \nOccupancy \nCode": "080Y",
+      "Occupancy Description": "Filter and wax paper Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 52,
+      "Occupanc\ny Code": 2081,
+      "P400 \nOccupancy \nCode": "081Y",
+      "Occupancy Description": "Fireworks Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 53,
+      "Occupanc\ny Code": 2082,
+      "P400 \nOccupancy \nCode": "082Y",
+      "Occupancy Description": "Flax / Hemp Mills",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 54,
+      "Occupanc\ny Code": 2085,
+      "P400 \nOccupancy \nCode": "085Y",
+      "Occupancy Description": "Foam Rubber Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 55,
+      "Occupanc\ny Code": 2084,
+      "P400 \nOccupancy \nCode": "084Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Foamed Plastics Manufacturing and / or converting plants",
+      "": null
+    },
+    {
+      "S No": 56,
+      "Occupanc\ny Code": 2086,
+      "P400 \nOccupancy \nCode": "086Y",
+      "Occupancy Description": "French Polish Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 57,
+      "Occupanc\ny Code": 2089,
+      "P400 \nOccupancy \nCode": "089E",
+      "Occupancy Description": "Garment Makers, Topee, Hats and the like makers",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 58,
+      "Occupanc\ny Code": 4008,
+      "P400 \nOccupancy \nCode": "S27X",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Gas Holders/ Bullets/spheres and storages for liquefied gases except for Nitrogen, Carbon dioxide and inert gases",
+      "": null
+    },
+    {
+      "S No": 59,
+      "Occupanc\ny Code": 4009,
+      "P400 \nOccupancy \nCode": "S28E",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Gas Holders/ Vessels for Nitrogen, Carbon dioxide and inert gases",
+      "": null
+    },
+    {
+      "S No": 60,
+      "Occupanc\ny Code": 2099,
+      "P400 \nOccupancy \nCode": "099Y",
+      "Occupancy Description": "Grease / Wax Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    }
+  ],
+  "table_9": [
+    {
+      "S No": 1,
+      "Occupancy \nCode": 1024,
+      "P400 \nOccupancy \nCode": "SR33",
+      "Occupancy Description": "Shops dealing in hazardous goods",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 2,
+      "Occupancy \nCode": 1025,
+      "P400 \nOccupancy \nCode": "SR35",
+      "Occupancy Description": "Arms and Ammunition dealers",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 3,
+      "Occupancy \nCode": 2004,
+      "P400 \nOccupancy \nCode": "A04C",
+      "Occupancy Description": "Agarbatti manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 4,
+      "Occupancy \nCode": 2005,
+      "P400 \nOccupancy \nCode": "005Y",
+      "Occupancy Description": "Aircraft Hangers",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 5,
+      "Occupancy \nCode": 2008,
+      "P400 \nOccupancy \nCode": "008D",
+      "Occupancy Description": "Aluminium, Zinc, Copper Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 6,
+      "Occupancy \nCode": 2012,
+      "P400 \nOccupancy \nCode": "012Y",
+      "Occupancy Description": "Audio/Video Cassette Manufacturing Non Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 7,
+      "Occupancy \nCode": 2212,
+      "P400 \nOccupancy \nCode": "213B",
+      "Occupancy Description": "Automobile Filter Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 8,
+      "Occupancy \nCode": 2015,
+      "P400 \nOccupancy \nCode": "015X",
+      "Occupancy Description": "Basket Weavers and Cane Furniture Makers",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 9,
+      "Occupancy \nCode": 2016,
+      "P400 \nOccupancy \nCode": "016C",
+      "Occupancy Description": "Battery Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 10,
+      "Occupancy \nCode": 2017,
+      "P400 \nOccupancy \nCode": "017Y",
+      "Occupancy Description": "Beedi Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 11,
+      "Occupancy \nCode": 2019,
+      "P400 \nOccupancy \nCode": "019Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Bituminised Paper and / or Hessian Cloth Manufacturing including Tar Felt Manufacturing."
+    },
+    {
+      "S No": 12,
+      "Occupancy \nCode": 2020,
+      "P400 \nOccupancy \nCode": "020X",
+      "Occupancy Description": "Book Binders, Envelope and Paper Bag Manufacturing",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 13,
+      "Occupancy \nCode": 2026,
+      "P400 \nOccupancy \nCode": "026X",
+      "Occupancy Description": "Cable Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 14,
+      "Occupancy \nCode": 2027,
+      "P400 \nOccupancy \nCode": "027Y",
+      "Occupancy Description": "Camphor Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 15,
+      "Occupancy \nCode": 2028,
+      "P400 \nOccupancy \nCode": "028Y",
+      "Occupancy Description": "Candle Works",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 16,
+      "Occupancy \nCode": 2031,
+      "P400 \nOccupancy \nCode": "031Y",
+      "Occupancy Description": "Carbon paper / Typewriter Ribbon Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 17,
+      "Occupancy \nCode": 2033,
+      "P400 \nOccupancy \nCode": "033Y",
+      "Occupancy Description": "Cardboard Box Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 18,
+      "Occupancy \nCode": 2034,
+      "P400 \nOccupancy \nCode": "034X",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 19,
+      "Occupancy \nCode": 2035,
+      "P400 \nOccupancy \nCode": "035Y",
+      "Occupancy Description": "Carpet and Drugget Manufacturing (Cotton/jute/wool)",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 20,
+      "Occupancy \nCode": 2039,
+      "P400 \nOccupancy \nCode": "039Y",
+      "Occupancy Description": "Celluloid Goods Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 21,
+      "Occupancy \nCode": 2041,
+      "P400 \nOccupancy \nCode": "041D",
+      "Occupancy Description": "Cement Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 22,
+      "Occupancy \nCode": 2043,
+      "P400 \nOccupancy \nCode": "043Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Chemical Manufacturing (Using materials with Flash Point below 32o C), Bulk Drug Manufacturing"
+    },
+    {
+      "S No": 23,
+      "Occupancy \nCode": 2044,
+      "P400 \nOccupancy \nCode": "044E",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Chemical Manufacturing(others), Pharmaceuticals, Toiletry products"
+    },
+    {
+      "S No": 24,
+      "Occupancy \nCode": 2045,
+      "P400 \nOccupancy \nCode": "045E",
+      "Occupancy Description": "Cigar and Cigarette Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 25,
+      "Occupancy \nCode": 2047,
+      "P400 \nOccupancy \nCode": "047E",
+      "Occupancy Description": "Cigarette Filter Manufacturing (Others)Non Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 26,
+      "Occupancy \nCode": 2046,
+      "P400 \nOccupancy \nCode": "046Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Cigarette Filter Manufacturing (Using Solvents with Flash Point below 32o C)"
+    },
+    {
+      "S No": 27,
+      "Occupancy \nCode": 2048,
+      "P400 \nOccupancy \nCode": "047Y",
+      "Occupancy Description": "Cinema Film Production Studios",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 28,
+      "Occupancy \nCode": 2051,
+      "P400 \nOccupancy \nCode": "051E",
+      "Occupancy Description": "Cinema Theatres (For single screen)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 29,
+      "Occupancy \nCode": 2052,
+      "P400 \nOccupancy \nCode": "052Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Circus, Touring Drama Troupes and Touring Cinema Theatres"
+    },
+    {
+      "S No": 30,
+      "Occupancy \nCode": 2055,
+      "P400 \nOccupancy \nCode": "055X",
+      "Occupancy Description": "Coal Processing Plants",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    }
+  ],
+  "table_10": [
+    {
+      "S No": null,
+      "Occupanc\ny Code": null,
+      "P400 \nOccupancy \nCode": null,
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 91,
+      "Occupanc\ny Code": 3008,
+      "P400 \nOccupancy \nCode": "U12X",
+      "Occupancy Description": "Pipe lines (others)",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 92,
+      "Occupanc\ny Code": 2148,
+      "P400 \nOccupancy \nCode": "148X",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 93,
+      "Occupanc\ny Code": 2216,
+      "P400 \nOccupancy \nCode": "148Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 94,
+      "Occupanc\ny Code": 2149,
+      "P400 \nOccupancy \nCode": "149X",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Plywood / Wood veneering Factories/ Laminating Factories",
+      "": null
+    },
+    {
+      "S No": 95,
+      "Occupanc\ny Code": 2150,
+      "P400 \nOccupancy \nCode": "150Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Polyester Film Manufacturing / BOPP Film Manufacturing",
+      "": null
+    },
+    {
+      "S No": 96,
+      "Occupanc\ny Code": 2155,
+      "P400 \nOccupancy \nCode": "155Y",
+      "Occupancy Description": "Presses for carpets, rugs and tobacco Non Preferred",
+      "Preferred /Non \nPreferred": null,
+      "": null
+    },
+    {
+      "S No": 97,
+      "Occupanc\ny Code": 2153,
+      "P400 \nOccupancy \nCode": "153Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Presses for coir fibres/waste/Grass/fodder/boosa/Jute",
+      "": null
+    },
+    {
+      "S No": 98,
+      "Occupanc\ny Code": 2154,
+      "P400 \nOccupancy \nCode": "154Y",
+      "Occupancy Description": "Presses for coir yarn / cotton/senna leaves",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 99,
+      "Occupanc\ny Code": 2156,
+      "P400 \nOccupancy \nCode": "156X",
+      "Occupancy Description": "Presses for hides and skins",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 100,
+      "Occupanc\ny Code": 2157,
+      "P400 \nOccupancy \nCode": "157Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Printing Ink Manufacturing / Roller composition factories",
+      "": null
+    },
+    {
+      "S No": 101,
+      "Occupanc\ny Code": 2158,
+      "P400 \nOccupancy \nCode": "158D",
+      "Occupancy Description": "Printing Press",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 102,
+      "Occupanc\ny Code": 2160,
+      "P400 \nOccupancy \nCode": "160Y",
+      "Occupancy Description": "Pulverizing Plants (Others)",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 103,
+      "Occupanc\ny Code": 2164,
+      "P400 \nOccupancy \nCode": "164D",
+      "Occupancy Description": "Rope Works (others)",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 104,
+      "Occupanc\ny Code": 2163,
+      "P400 \nOccupancy \nCode": "163Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Rope works (Plastic), Assembling of Plastic Goods such as Toys and the like",
+      "": null
+    },
+    {
+      "S No": 105,
+      "Occupanc\ny Code": 2165,
+      "P400 \nOccupancy \nCode": "165Y",
+      "Occupancy Description": "Rubber Factories",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 106,
+      "Occupanc\ny Code": 2167,
+      "P400 \nOccupancy \nCode": "167X",
+      "Occupancy Description": "Rubber Goods Manufacturing without spreading",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 107,
+      "Occupanc\ny Code": 2166,
+      "P400 \nOccupancy \nCode": "166Y",
+      "Occupancy Description": "Rubber Goods Mfg with Spreading",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 108,
+      "Occupanc\ny Code": 2169,
+      "P400 \nOccupancy \nCode": "169X",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Saw Mills (including Timber Merchants premises where sawing is done).",
+      "": null
+    },
+    {
+      "S No": 109,
+      "Occupanc\ny Code": 2171,
+      "P400 \nOccupancy \nCode": "171Y",
+      "Occupancy Description": "Silk Mills / Spun Silk Mills",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 110,
+      "Occupanc\ny Code": 2173,
+      "P400 \nOccupancy \nCode": "173E",
+      "Occupancy Description": "Soap Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 111,
+      "Occupanc\ny Code": 2232,
+      "P400 \nOccupancy \nCode": "232C",
+      "Occupancy Description": "Sports Goods Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 112,
+      "Occupanc\ny Code": 2175,
+      "P400 \nOccupancy \nCode": "175Y",
+      "Occupancy Description": "Spray Painting, Powder coating",
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 113,
+      "Occupanc\ny Code": 4002,
+      "P400 \nOccupancy \nCode": "S21D",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 114,
+      "Occupanc\ny Code": 4013,
+      "P400 \nOccupancy \nCode": "O21Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 115,
+      "Occupanc\ny Code": 4006,
+      "P400 \nOccupancy \nCode": "S25Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Storage of Coir Waste, Coir Fibre, Caddies (Materials stored in Godowns & Silos)",
+      "": null
+    },
+    {
+      "S No": 116,
+      "Occupanc\ny Code": 4017,
+      "P400 \nOccupancy \nCode": "O25Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Storage of Coir Waste, Coir Fibre, Caddies (Materials stored in Open)",
+      "": null
+    },
+    {
+      "S No": 117,
+      "Occupanc\ny Code": 4003,
+      "P400 \nOccupancy \nCode": "S22Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 118,
+      "Occupanc\ny Code": 4014,
+      "P400 \nOccupancy \nCode": "O22Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 119,
+      "Occupanc\ny Code": 4004,
+      "P400 \nOccupancy \nCode": "S23Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    },
+    {
+      "S No": 120,
+      "Occupanc\ny Code": 4015,
+      "P400 \nOccupancy \nCode": "O23Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Non Preferred",
+      "": null
+    }
+  ],
+  "table_11": [
+    {
+      "S No": 61,
+      "Occupancy \nCode": 2100,
+      "P400 \nOccupancy \nCode": "100A",
+      "Occupancy Description": "Green Houses/ Algae/ Spirulina and the like",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 62,
+      "Occupancy \nCode": 2101,
+      "P400 \nOccupancy \nCode": "101E",
+      "Occupancy Description": "Gum/Glue/Gelatine Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 63,
+      "Occupancy \nCode": 2102,
+      "P400 \nOccupancy \nCode": "102E",
+      "Occupancy Description": "Gypsum board manufacturer",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 64,
+      "Occupancy \nCode": 2103,
+      "P400 \nOccupancy \nCode": "103D",
+      "Occupancy Description": "Hosiery, lace, Embroidery/Thread factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 65,
+      "Occupancy \nCode": 2109,
+      "P400 \nOccupancy \nCode": "109E",
+      "Occupancy Description": "Ink (excluding printing ink) ManufacturingNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 66,
+      "Occupancy \nCode": 2111,
+      "P400 \nOccupancy \nCode": "111X",
+      "Occupancy Description": "Jute Mills",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 67,
+      "Occupancy \nCode": 2112,
+      "P400 \nOccupancy \nCode": "112Y",
+      "Occupancy Description": "Katha Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 68,
+      "Occupancy \nCode": 2114,
+      "P400 \nOccupancy \nCode": "114Y",
+      "Occupancy Description": "Lac or Shellac Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 69,
+      "Occupancy \nCode": 2116,
+      "P400 \nOccupancy \nCode": "116Y",
+      "Occupancy Description": "Leather Goods Manufacturing (incl. boot/shoe)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 70,
+      "Occupancy \nCode": 2213,
+      "P400 \nOccupancy \nCode": "213C",
+      "Occupancy Description": "Lignite Handling System",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 71,
+      "Occupancy \nCode": 2119,
+      "P400 \nOccupancy \nCode": "119Y",
+      "Occupancy Description": "Liquefied Gas Bottling/Recovery PlantsNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 72,
+      "Occupancy \nCode": 2121,
+      "P400 \nOccupancy \nCode": "121E",
+      "Occupancy Description": "Man-made Fibre Manufacturing (using Cellulose)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 73,
+      "Occupancy \nCode": 2122,
+      "P400 \nOccupancy \nCode": "122X",
+      "Occupancy Description": "Man-made Fibre Manufacturing Plant (Others)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 74,
+      "Occupancy \nCode": 2124,
+      "P400 \nOccupancy \nCode": "124Y",
+      "Occupancy Description": "Match Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 75,
+      "Occupancy \nCode": 2125,
+      "P400 \nOccupancy \nCode": "125E",
+      "Occupancy Description": "Mattress and Pillow making",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 76,
+      "Occupancy \nCode": 2127,
+      "P400 \nOccupancy \nCode": "127E",
+      "Occupancy Description": "Metallizing Works (others)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 77,
+      "Occupancy \nCode": 2130,
+      "P400 \nOccupancy \nCode": "130D",
+      "Occupancy Description": "Mineral Oil blending and processing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 78,
+      "Occupancy \nCode": 2229,
+      "P400 \nOccupancy \nCode": "229C",
+      "Occupancy Description": "Multiplex Theatre Complexes",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 79,
+      "Occupancy \nCode": 2133,
+      "P400 \nOccupancy \nCode": "133Y",
+      "Occupancy Description": "Nitro Cellulose Manufacturing - Industrial Grade",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 80,
+      "Occupancy \nCode": 2214,
+      "P400 \nOccupancy \nCode": "333Y",
+      "Occupancy Description": "Nitro Cellulose Manufacturing - OthersNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 81,
+      "Occupancy \nCode": 2134,
+      "P400 \nOccupancy \nCode": "134X",
+      "Occupancy Description": "Non-woven fabric Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 82,
+      "Occupancy \nCode": 2139,
+      "P400 \nOccupancy \nCode": "139Y",
+      "Occupancy Description": "Oil and Leather Cloth Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 83,
+      "Occupancy \nCode": 2136,
+      "P400 \nOccupancy \nCode": "136E",
+      "Occupancy Description": "Oil Distillation Plants (essential)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 84,
+      "Occupancy \nCode": 2135,
+      "P400 \nOccupancy \nCode": "135Y",
+      "Occupancy Description": "Oil Extraction",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 85,
+      "Occupancy \nCode": 2141,
+      "P400 \nOccupancy \nCode": "141Y",
+      "Occupancy Description": "Paint (others) and Varnish Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 86,
+      "Occupancy \nCode": 2140,
+      "P400 \nOccupancy \nCode": "140E",
+      "Occupancy Description": "Paint factories (Water based)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 87,
+      "Occupancy \nCode": 2142,
+      "P400 \nOccupancy \nCode": "142Y",
+      "Occupancy Description": "Paints - Nitrocellulose based",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 88,
+      "Occupancy \nCode": 2144,
+      "P400 \nOccupancy \nCode": "144Y",
+      "Occupancy Description": "Paper and Cardboard Mills (including Lamination)",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 89,
+      "Occupancy \nCode": 2145,
+      "P400 \nOccupancy \nCode": "145Y",
+      "Occupancy Description": "Particle Board Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 90,
+      "Occupancy \nCode": 2147,
+      "P400 \nOccupancy \nCode": "147X",
+      "Occupancy Description": "Petroleum Coke Calcination",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    }
+  ],
+  "table_12": [
+    {
+      "S No": 121,
+      "Occupancy \nCode": 2180,
+      "P400 \nOccupancy \nCode": "179C",
+      "Occupancy Description": "Sugar factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 122,
+      "Occupancy \nCode": 2181,
+      "P400 \nOccupancy \nCode": "180Y",
+      "Occupancy Description": "Surgical Cotton Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 123,
+      "Occupancy \nCode": 4010,
+      "P400 \nOccupancy \nCode": "S29X",
+      "Occupancy Description": "Tanks containing liquids flashing at 32o C and below",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 124,
+      "Occupancy \nCode": 2184,
+      "P400 \nOccupancy \nCode": "182B",
+      "Occupancy Description": "Tapioca factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 125,
+      "Occupancy \nCode": 2185,
+      "P400 \nOccupancy \nCode": "183X",
+      "Occupancy Description": "Tarpaulin and canvas proofing factoriesNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 126,
+      "Occupancy \nCode": 2186,
+      "P400 \nOccupancy \nCode": "184B",
+      "Occupancy Description": "Tea blending/packing factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 127,
+      "Occupancy \nCode": 2211,
+      "P400 \nOccupancy \nCode": "187Y",
+      "Occupancy Description": "Textile Mills - Composite mills",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 128,
+      "Occupancy \nCode": 2189,
+      "P400 \nOccupancy \nCode": "188Y",
+      "Occupancy Description": "Textile Mills - Spinning mills",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 129,
+      "Occupancy \nCode": 2193,
+      "P400 \nOccupancy \nCode": "191Y",
+      "Occupancy Description": "Tobacco Curing / Redrying Factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 130,
+      "Occupancy \nCode": 2194,
+      "P400 \nOccupancy \nCode": "192Y",
+      "Occupancy Description": "Tobacco grinding/ crushing ManufacturingNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 131,
+      "Occupancy \nCode": 4005,
+      "P400 \nOccupancy \nCode": "S24Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Transporter's Godowns and Godowns of clearing and forwarding agents.  (Materials stored in Godowns & Silos)"
+    },
+    {
+      "S No": 132,
+      "Occupancy \nCode": 4016,
+      "P400 \nOccupancy \nCode": "O24Y",
+      "Occupancy Description": null,
+      "Preferred /Non \nPreferred": "Transporter's Godowns and Godowns of clearing and forwarding agents. (Materials stored in Open)"
+    },
+    {
+      "S No": 133,
+      "Occupancy \nCode": 2195,
+      "P400 \nOccupancy \nCode": "193Y",
+      "Occupancy Description": "Turpentine and rosin distilleries",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 134,
+      "Occupancy \nCode": 2197,
+      "P400 \nOccupancy \nCode": "195X",
+      "Occupancy Description": "Tyre Retreading and Resoling factoriesNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 135,
+      "Occupancy \nCode": 2196,
+      "P400 \nOccupancy \nCode": "194X",
+      "Occupancy Description": "Tyres and Tubes Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 136,
+      "Occupancy \nCode": 4019,
+      "P400 \nOccupancy \nCode": "O37Y",
+      "Occupancy Description": "Vehicles stored in Open Including TractorsNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 137,
+      "Occupancy \nCode": 2199,
+      "P400 \nOccupancy \nCode": "197X",
+      "Occupancy Description": "Velvet Cloth Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 138,
+      "Occupancy \nCode": 30142.0,
+      "P400 \nOccupancy \nCode": "U19D",
+      "Occupancy Description": "Cellular Network",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 139,
+      "Occupancy \nCode": 2204,
+      "P400 \nOccupancy \nCode": "202Y",
+      "Occupancy Description": "Wood seasoning/treatment/ impregnationNon Preferred",
+      "Preferred /Non \nPreferred": null
+    },
+    {
+      "S No": 140,
+      "Occupancy \nCode": 2205,
+      "P400 \nOccupancy \nCode": "203X",
+      "Occupancy Description": "Wool cleaning and pressing factories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 141,
+      "Occupancy \nCode": 2206,
+      "P400 \nOccupancy \nCode": "204Y",
+      "Occupancy Description": "Woollen Mills/Fur garments and accessories",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    },
+    {
+      "S No": 142,
+      "Occupancy \nCode": 2208,
+      "P400 \nOccupancy \nCode": "206D",
+      "Occupancy Description": "Zip fasteners Manufacturing",
+      "Preferred /Non \nPreferred": "Non Preferred"
+    }
+  ],
+  "table_13": [
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    },
+    {
+      "Non-Motor Non Preferred Occupancy": null,
+      "": null
+    }
+  ]
+}
